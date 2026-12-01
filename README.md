@@ -15,7 +15,7 @@ project_repo/
     └── test_example.py
 ```
 
-#### `pyrproject.tml`
+#### `pyproject.tml`
 This is a configuration file, which you can read more about at https://packaging.python.org/en/latest/tutorials/packaging-projects/. This is primarily for specifying your build system, project metadata, and dependencies.
 
 
