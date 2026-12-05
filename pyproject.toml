@@ -17,6 +17,7 @@ dependencies = [
   "qiskit",
   "qiskit-aer",
   "qiskit-experiments",
+  "jinja2",
   "pytest"
 ]
 
