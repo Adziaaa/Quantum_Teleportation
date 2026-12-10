@@ -1,8 +1,4 @@
-# Quantum Teleportation — Detailed Project Plan
-
-**Team:** 2 people  
-**Approach:** Divide independent tasks, then integrate and review together. The project is organized by work packages rather than a fixed calendar. Build on concepts you already know and revisit theory when it is needed for implementation or analysis.
-
+# Quantum Teleportation - Detailed Project Plan with usage of AI
 ---
 
 ## Part 1 — Standard teleportation protocol
