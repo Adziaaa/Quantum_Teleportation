@@ -1,56 +1,28 @@
-# QC 803: Final Project Repository Template
+# Quantum Teleportation Protocol
 
-This is an optional template for the QC 803 final project based on https://packaging.python.org/en/latest/tutorials/packaging-projects/.
+This project uses Qiskit to build and study quantum teleportation circuits.
+It explores measurement outcomes, correction operations, state tomography, noise,
+and teleportation of multiple qubits and a T gate.
 
-## File Structure
-```
-project_repo/
-├── pyproject.toml
-├── README.md
-├── src/
-│   └── example_package/
-│       ├── __init__.py
-│       └── example.py
-└── tests/
-    └── test_example.py
-```
+For a full understanding of the repository, please read the report separately.
 
-#### `pyproject.tml`
-This is a configuration file, which you can read more about at https://packaging.python.org/en/latest/tutorials/packaging-projects/. This is primarily for specifying your build system, project metadata, and dependencies.
+## Start here
 
+Run the main notebook from top to bottom:
 
-#### `README.md` 
-This document should clearly describe both the structure of your code and how to run it, including examples.
+1. Install Python and Jupyter.
+2. Install the project packages:
 
-#### `src/`
-This is the folder for your source code, which will include all of the packages that you build. For this project, you will likely just make a single package `src/project_name/` containing an `__init__.py` file and the files containing the functions, classes, etc. provided by your package.
+   ```bash
+   python -m pip install qiskit qiskit-aer qiskit-experiments matplotlib numpy pandas jinja2 jupyter
+   ```
 
-#### `tests/`
-This is the folder that will contain all of the unit tests that you write.
+3. Open `Project_notebook/project.ipynb` in Jupyter or VS Code.
+4. Select the Python environment where you installed the packages, then run all cells.
 
-## Installation
+## Project files
 
-Before installing, we recommend first setting up a virtual environment.
-```sh
-python -m venv .venv
-source .venv/bin/activate
-```
-
-Then, you can install the project package using `pip` as shown below.
-```sh
-pip install .
-```
-
-## Tests
-Unit tests can be run using `pytest` (see https://docs.pytest.org/en/stable/ for more details), which should output something like the following.
-```
-======================================== test session starts ========================================
-platform darwin -- Python 3.14.0, pytest-9.0.1, pluggy-1.6.0
-rootdir: /path/to/qc803-project-repo-template
-configfile: pyproject.toml
-collected 1 item                                                                                    
-
-tests/test_example.py .                                                                       [100%]
-
-========================================= 1 passed in 0.00s =========================================
-```
+- `Project_notebook/project.ipynb` — main notebook to run.
+- `description/quantum_teleportation_project.md` — project goals and task descriptions.
+- `plan/` — planning documents to help understand and organize the task.
+- `lab_lecture/` — supporting course materials.
