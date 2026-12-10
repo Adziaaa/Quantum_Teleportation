@@ -1,7 +1,4 @@
-# Quantum Teleportation — Project Plan
-
-**Team:** 2 people
-
+# Quantum Teleportation
 ## Project parts
 
 | Part | Focus | Main outcome |
@@ -35,22 +32,5 @@
 8. Omitted corrections and classical communication
 9. T-gate teleportation with a magic state
 10. Results, discussion and conclusion
-
-## Final checklist
-
-- [ ] Basic teleportation works
-- [ ] All four measurement branches are verified
-- [ ] Feedforward corrections work
-- [ ] General one-qubit states are teleported
-- [ ] X, Y and Z measurements work
-- [ ] Tomography and unit tests are implemented
-- [ ] Latency and dephasing are analyzed
-- [ ] Depolarizing noise and amplitude damping are analyzed
-- [ ] Multiple-qubit teleportation is tested
-- [ ] Conditional and averaged states without corrections are compared
-- [ ] T-gate injection and both branches are verified
-- [ ] Noisy magic-state preparation is compared with direct T-gate application
-- [ ] Report is reviewed by both team members
-- [ ] Final code and results are reproducible
 
 **Working principle:** implement → verify → introduce noise → extend → analyze → report.
