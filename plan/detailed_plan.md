@@ -1,4 +1,4 @@
-# Quantum Teleportation - Detailed Project Plan with usage of AI
+# Quantum Teleportation - Detailed Project Plan (created with usage of AI)
 ---
 
 ## Part 1 — Standard teleportation protocol
