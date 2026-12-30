@@ -1,28 +1,70 @@
-# Quantum Teleportation Protocol
+# Quantum Teleportation — Project Guide
 
-This project uses Qiskit to build and study quantum teleportation circuits.
-It explores measurement outcomes, correction operations, state tomography, noise,
-and teleportation of multiple qubits and a T gate.
+This repository contains our implementation of the quantum teleportation project
+assigned in the Quantum Programming course (QC803). We used Qiskit to implement the
+protocol, run the simulations, and analyze the results.
 
-For a full understanding of the repository, please read the report separately.
+The [`report/`](report/) folder contains the final written report. It explains each
+completed task, the methods used, and the observed results. The
+[`Project_notebook/project.ipynb`](Project_notebook/project.ipynb) contains the
+corresponding implementation and figures.
 
-## Start here
+## Where to start
 
-Run the main notebook from top to bottom:
+For the clearest overview, read the files in this order:
 
-1. Install Python and Jupyter.
-2. Install the project packages:
+1. [`description/quantum_teleportation_project.md`](description/quantum_teleportation_project.md) -
+   the original assignment.
+2. [`Project_notebook/project.ipynb`](Project_notebook/project.ipynb) - the implementation,
+   simulations, tests, plots, and results.
+3. [`report/`](report/) - the final report describing the theory, work completed,
+   and conclusions.
 
-   ```bash
-   python -m pip install qiskit qiskit-aer qiskit-experiments matplotlib numpy pandas jinja2 jupyter
-   ```
+## How to run the project
 
-3. Open `Project_notebook/project.ipynb` in Jupyter or VS Code.
-4. Select the Python environment where you installed the packages, then run all cells.
+We recommend using Python 3.9 or newer with Jupyter Notebook or Jupyter support in
+VS Code.
 
-## Project files
+```bash
+python -m venv .venv
+```
 
-- `Project_notebook/project.ipynb` — main notebook to run.
-- `description/quantum_teleportation_project.md` — project goals and task descriptions.
-- `plan/` — planning documents to help understand and organize the task.
-- `lab_lecture/` — supporting course materials.
+Activate the environment on Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+Activate the environment on Linux or macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+Install the required libraries and start Jupyter:
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install qiskit qiskit-aer qiskit-experiments jinja2 jupyter matplotlib numpy pandas
+jupyter notebook
+```
+
+Open [`Project_notebook/project.ipynb`](Project_notebook/project.ipynb), select the
+virtual environment as the kernel, and run the cells from top to bottom. Running the
+notebook from the repository root allows relative paths to find the
+[`figures/`](figures/) folder correctly.
+
+In case of an issues, please email Adriana Jaworska - adjaw23@student.sdu.dk or Clara Marie Witte -clwit26@student.sdu.dk .
+
+## Report
+
+The [`report/`](report/) folder contains the final report for the project.
+It describes each task, the implementation and theory behind it, the experimental
+results, and the conclusions. It should be used as the detailed reference for the
+work completed.
+
+## Figures
+
+The [`figures/`](figures/) directory contains the diagrams and plots used in the
+analysis and report.
+
