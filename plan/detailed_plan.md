@@ -1,9 +1,10 @@
-# Quantum Teleportation - Detailed Project Plan (created with usage of AI)
+# Quantum Teleportation - Detailed Project Plan (created with usage of AI- ChatGPT)
 ---
 
 ## Part 1 — Standard teleportation protocol
 
 **Goal:** Implement the standard one-qubit teleportation protocol.
+**Working principle:** implement → verify → introduce noise → extend → analyze → report.
 
 ### Actions
 1. Review the teleportation material in Lecture 2.5, Section 3.7 and Lab 2.5.
